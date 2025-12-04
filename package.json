@@ -1,0 +1,22 @@
+{
+  "name": "jarvis-do-mago",
+  "version": "1.0.0",
+  "description": "Criado para facilitar e viabilizar o uso do projeto baileys.",
+  "license": "MIT",
+  "author": "Mago Programador",
+  "type": "commonjs",
+  "main": "main.js",
+  "scripts": {
+    "start": "node src/main.js"
+  },
+  "dependencies": {
+    "@adiwajshing/baileys": "^5.0.0",
+    "@cacheable/node-cache": "^1.7.4",
+    "baileys": "^7.0.0-rc.6",
+    "mime-types": "^3.0.1",
+    "node-fetch": "^3.3.2",
+    "pino": "^10.1.0",
+    "qrcode-terminal": "^0.12.0",
+    "wa-sticker-formatter": "^4.4.4"
+  }
+}

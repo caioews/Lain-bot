@@ -1,0 +1,5848 @@
+{
+  "558585812831": {
+    "nome": "Maycon Rodrigues",
+    "saldo": 1500,
+    "registro": 1763604764321,
+    "lastDaily": 1764790447498,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 1764864104394,
+    "farm_ate": 1764877057672,
+    "pokemons": [
+      {
+        "id": 12,
+        "nome": "eternatus",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\890.png",
+        "data": 1764182219679,
+        "level": 9,
+        "xp": 225,
+        "treinando": false,
+        "fimTreino": null,
+        "golpes": [
+          {
+            "nome": "toxic",
+            "nivel": 8,
+            "power": 0,
+            "accuracy": 90,
+            "pp": 10,
+            "type": "poison"
+          },
+          {
+            "nome": "agility",
+            "nivel": 1,
+            "power": 0,
+            "accuracy": 100,
+            "pp": 30,
+            "type": "psychic"
+          },
+          {
+            "nome": "confuse-ray",
+            "nivel": 1,
+            "power": 0,
+            "accuracy": 100,
+            "pp": 10,
+            "type": "ghost"
+          },
+          {
+            "nome": "poison-tail",
+            "nivel": 1,
+            "power": 50,
+            "accuracy": 100,
+            "pp": 25,
+            "type": "poison"
+          }
+        ],
+        "hp": 100,
+        "dead": false
+      },
+      {
+        "id": 17,
+        "nome": "reshiram",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\643.png",
+        "data": 1764293788661,
+        "level": 7,
+        "xp": 13,
+        "treinando": false,
+        "fimTreino": null,
+        "golpes": [
+          {
+            "nome": "dragon-rage",
+            "nivel": 1,
+            "power": 0,
+            "accuracy": 100,
+            "pp": 10,
+            "type": "dragon"
+          },
+          {
+            "nome": "fire-fang",
+            "nivel": 1,
+            "power": 65,
+            "accuracy": 95,
+            "pp": 15,
+            "type": "fire"
+          }
+        ],
+        "hp": 100,
+        "dead": false
+      },
+      {
+        "id": 18,
+        "nome": "solgaleo",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\791.png",
+        "data": 1764668862085,
+        "level": 1,
+        "xp": 11,
+        "treinando": false,
+        "fimTreino": null,
+        "HP": null
+      },
+      {
+        "id": 19,
+        "nome": "yveltal",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\717.png",
+        "data": 1764685024952,
+        "level": 1,
+        "xp": 0,
+        "treinando": false,
+        "fimTreino": null,
+        "HP": null
+      },
+      {
+        "id": 20,
+        "nome": "kyogre",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\382.png",
+        "data": 1764864107685,
+        "level": 1,
+        "xp": 0,
+        "treinando": false,
+        "fimTreino": null,
+        "HP": null
+      },
+      {
+        "id": 21,
+        "nome": "necrozma",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\800.png",
+        "data": 1764864143560,
+        "level": 1,
+        "xp": 0,
+        "treinando": false,
+        "fimTreino": null,
+        "HP": null
+      }
+    ]
+  },
+  "558587813823": {
+    "nome": "Johnatha",
+    "saldo": 9519,
+    "registro": 1763604786384,
+    "lastDaily": 1764875528905,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 1763772680317,
+    "lastChatReward": 1764886178162,
+    "farm_ate": null,
+    "pokemons": [
+      {
+        "nome": "leafeon",
+        "id": 8,
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\470.png",
+        "data": 1764098145441,
+        "level": 10,
+        "xp": 154,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100,
+        "golpes": [
+          {
+            "nome": "sand-attack",
+            "nivel": 8,
+            "power": 0,
+            "accuracy": 100,
+            "pp": 15,
+            "type": "ground"
+          },
+          {
+            "nome": "tackle",
+            "nivel": 1,
+            "power": 40,
+            "accuracy": 100,
+            "pp": 35,
+            "type": "normal"
+          },
+          {
+            "nome": "take-down",
+            "nivel": 1,
+            "power": 90,
+            "accuracy": 85,
+            "pp": 20,
+            "type": "normal"
+          },
+          {
+            "nome": "tail-whip",
+            "nivel": 1,
+            "power": 0,
+            "accuracy": 100,
+            "pp": 30,
+            "type": "normal"
+          }
+        ]
+      },
+      {
+        "nome": "sylveon",
+        "id": 9,
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\700.png",
+        "data": 1764098748570,
+        "level": 10,
+        "xp": 80,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100,
+        "golpes": [
+          {
+            "nome": "sand-attack",
+            "nivel": 5,
+            "power": 0,
+            "accuracy": 100,
+            "pp": 15,
+            "type": "ground"
+          },
+          {
+            "nome": "tackle",
+            "nivel": 1,
+            "power": 40,
+            "accuracy": 100,
+            "pp": 35,
+            "type": "normal"
+          },
+          {
+            "nome": "take-down",
+            "nivel": 1,
+            "power": 90,
+            "accuracy": 85,
+            "pp": 20,
+            "type": "normal"
+          },
+          {
+            "nome": "tail-whip",
+            "nivel": 1,
+            "power": 0,
+            "accuracy": 100,
+            "pp": 30,
+            "type": "normal"
+          }
+        ]
+      },
+      {
+        "id": 11,
+        "nome": "glaceon",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\471.png",
+        "data": 1764121563525,
+        "level": 10,
+        "xp": 92,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100,
+        "golpes": [
+          {
+            "nome": "sand-attack",
+            "nivel": 8,
+            "power": 0,
+            "accuracy": 100,
+            "pp": 15,
+            "type": "ground"
+          },
+          {
+            "nome": "tackle",
+            "nivel": 1,
+            "power": 40,
+            "accuracy": 100,
+            "pp": 35,
+            "type": "normal"
+          },
+          {
+            "nome": "take-down",
+            "nivel": 1,
+            "power": 90,
+            "accuracy": 85,
+            "pp": 20,
+            "type": "normal"
+          },
+          {
+            "nome": "tail-whip",
+            "nivel": 1,
+            "power": 0,
+            "accuracy": 100,
+            "pp": 30,
+            "type": "normal"
+          }
+        ]
+      },
+      {
+        "id": 12,
+        "nome": "espeon",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\196.png",
+        "data": 1764206466935,
+        "level": 10,
+        "xp": 28,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100,
+        "golpes": [
+          {
+            "nome": "tackle",
+            "nivel": 1,
+            "power": 40,
+            "accuracy": 100,
+            "pp": 35,
+            "type": "normal"
+          },
+          {
+            "nome": "take-down",
+            "nivel": 1,
+            "power": 90,
+            "accuracy": 85,
+            "pp": 20,
+            "type": "normal"
+          },
+          {
+            "nome": "tail-whip",
+            "nivel": 1,
+            "power": 0,
+            "accuracy": 100,
+            "pp": 30,
+            "type": "normal"
+          },
+          {
+            "nome": "bite",
+            "nivel": 1,
+            "power": 60,
+            "accuracy": 100,
+            "pp": 25,
+            "type": "dark"
+          }
+        ]
+      },
+      {
+        "id": 16,
+        "nome": "umbreon",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\197.png",
+        "data": 1764251956269,
+        "level": 10,
+        "xp": 122,
+        "treinando": true,
+        "fimTreino": 1764887243734,
+        "hp": 100,
+        "golpes": [
+          {
+            "nome": "tackle",
+            "nivel": 1,
+            "power": 40,
+            "accuracy": 100,
+            "pp": 35,
+            "type": "normal"
+          },
+          {
+            "nome": "take-down",
+            "nivel": 1,
+            "power": 90,
+            "accuracy": 85,
+            "pp": 20,
+            "type": "normal"
+          },
+          {
+            "nome": "tail-whip",
+            "nivel": 1,
+            "power": 0,
+            "accuracy": 100,
+            "pp": 30,
+            "type": "normal"
+          },
+          {
+            "nome": "bite",
+            "nivel": 1,
+            "power": 60,
+            "accuracy": 100,
+            "pp": 25,
+            "type": "dark"
+          }
+        ]
+      }
+    ]
+  },
+  "558598630666": {
+    "nome": "caio henrique",
+    "saldo": 11274,
+    "registro": 1763604904680,
+    "lastDaily": 1764875519620,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 1764875844741,
+    "lastChatReward": 1764864156771,
+    "farm_ate": 1764887243650,
+    "pokemons": [
+      {
+        "nome": "lucario",
+        "id": 11,
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\448.png",
+        "data": 1764083114554,
+        "level": 5,
+        "xp": 107,
+        "treinando": false,
+        "fimTreino": null,
+        "golpes": [
+          {
+            "nome": "bullet-punch",
+            "nivel": 5,
+            "power": 40,
+            "accuracy": 100,
+            "pp": 30,
+            "type": "steel"
+          },
+          {
+            "nome": "quick-attack",
+            "nivel": 1,
+            "power": 40,
+            "accuracy": 100,
+            "pp": 30,
+            "type": "normal"
+          },
+          {
+            "nome": "screech",
+            "nivel": 1,
+            "power": 0,
+            "accuracy": 85,
+            "pp": 40,
+            "type": "normal"
+          },
+          {
+            "nome": "reversal",
+            "nivel": 1,
+            "power": 0,
+            "accuracy": 100,
+            "pp": 15,
+            "type": "fighting"
+          }
+        ],
+        "hp": 100,
+        "dead": false
+      },
+      {
+        "id": 15,
+        "nome": "raikou",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\243.png",
+        "data": 1764155958221,
+        "level": 6,
+        "xp": 291,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100,
+        "golpes": [
+          {
+            "nome": "leer",
+            "nivel": 1,
+            "power": 0,
+            "accuracy": 100,
+            "pp": 30,
+            "type": "normal"
+          },
+          {
+            "nome": "extreme-speed",
+            "nivel": 1,
+            "power": 80,
+            "accuracy": 100,
+            "pp": 5,
+            "type": "normal"
+          },
+          {
+            "nome": "charge",
+            "nivel": 1,
+            "power": 0,
+            "accuracy": 100,
+            "pp": 20,
+            "type": "electric"
+          }
+        ]
+      },
+      {
+        "id": 19,
+        "nome": "kyurem",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\646.png",
+        "data": 1764272543688,
+        "level": 3,
+        "xp": 45,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100,
+        "golpes": [
+          {
+            "nome": "dragon-rage",
+            "nivel": 1,
+            "power": 0,
+            "accuracy": 100,
+            "pp": 10,
+            "type": "dragon"
+          },
+          {
+            "nome": "icy-wind",
+            "nivel": 1,
+            "power": 55,
+            "accuracy": 95,
+            "pp": 15,
+            "type": "ice"
+          },
+          {
+            "nome": "freeze-dry",
+            "nivel": 1,
+            "power": 70,
+            "accuracy": 100,
+            "pp": 20,
+            "type": "ice"
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "nome": "gardevoir",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\282.png",
+        "data": 1764287374420,
+        "level": 3,
+        "xp": 41,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100,
+        "golpes": [
+          {
+            "nome": "growl",
+            "nivel": 1,
+            "power": 0,
+            "accuracy": 100,
+            "pp": 40,
+            "type": "normal"
+          },
+          {
+            "nome": "charm",
+            "nivel": 1,
+            "power": 0,
+            "accuracy": 100,
+            "pp": 20,
+            "type": "fairy"
+          },
+          {
+            "nome": "healing-wish",
+            "nivel": 1,
+            "power": 0,
+            "accuracy": 100,
+            "pp": 10,
+            "type": "psychic"
+          },
+          {
+            "nome": "misty-terrain",
+            "nivel": 1,
+            "power": 0,
+            "accuracy": 100,
+            "pp": 10,
+            "type": "fairy"
+          }
+        ]
+      },
+      {
+        "id": 7,
+        "nome": "dialga",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\483.png",
+        "data": 1764325822769,
+        "level": 2,
+        "xp": 59,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100,
+        "golpes": [
+          {
+            "nome": "scary-face",
+            "nivel": 1,
+            "power": 0,
+            "accuracy": 100,
+            "pp": 10,
+            "type": "normal"
+          },
+          {
+            "nome": "twister",
+            "nivel": 1,
+            "power": 40,
+            "accuracy": 100,
+            "pp": 20,
+            "type": "dragon"
+          }
+        ]
+      },
+      {
+        "id": 8,
+        "nome": "latios",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\381.png",
+        "data": 1764413047538,
+        "level": 2,
+        "xp": 1,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100,
+        "golpes": [
+          {
+            "nome": "psywave",
+            "nivel": 1
+          }
+        ]
+      }
+    ]
+  },
+  "558596028360": {
+    "nome": "Kayque Garcês",
+    "saldo": 32035,
+    "registro": 1763630654088,
+    "lastDaily": 1764348303806,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 1763986211869,
+    "lastChatReward": 1764847845703,
+    "farm_ate": null,
+    "pokemons": [
+      {
+        "nome": "goodra",
+        "id": 16,
+        "imagem": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/706.png",
+        "data": 1764018148314,
+        "level": 4,
+        "xp": 10,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100
+      },
+      {
+        "nome": "shiftry",
+        "id": 17,
+        "imagem": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/275.png",
+        "data": 1764018360206,
+        "level": 4,
+        "xp": 7,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100
+      },
+      {
+        "nome": "bouffalant",
+        "id": 18,
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\626.png",
+        "data": 1764070249639,
+        "level": 3,
+        "xp": 126,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100
+      },
+      {
+        "nome": "yanma",
+        "id": 19,
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\193.png",
+        "data": 1764070980351,
+        "level": 4,
+        "xp": 2,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100
+      },
+      {
+        "nome": "nidoking",
+        "id": 20,
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\34.png",
+        "data": 1764082877073,
+        "level": 3,
+        "xp": 98,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100
+      },
+      {
+        "nome": "regirock",
+        "id": 21,
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\377.png",
+        "data": 1764084455663,
+        "level": 3,
+        "xp": 68,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100
+      }
+    ]
+  },
+  "558588836796": {
+    "nome": "João Victor",
+    "saldo": 34899,
+    "registro": 1763630654394,
+    "lastDaily": 1764709569651,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 1764725766006,
+    "pokemons": []
+  },
+  "558586565754": {
+    "nome": "Joel Alves",
+    "saldo": 7689,
+    "registro": 1763633278937,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 1763821768092,
+    "lastChatReward": 1763821435709,
+    "farm_ate": null,
+    "pokemons": []
+  },
+  "558586578035": {
+    "nome": "Daniel Pimentel",
+    "saldo": 110,
+    "registro": 1763636644971,
+    "lastDaily": 1764685014413,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 1763820078458,
+    "farm_ate": null,
+    "lastChatReward": 1764875552298,
+    "pokemons": [
+      {
+        "nome": "palkia",
+        "id": 22,
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\484.png",
+        "data": 1764076763852,
+        "level": 3,
+        "xp": 69,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100
+      },
+      {
+        "nome": "deoxys-normal",
+        "id": 24,
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\386.png",
+        "data": 1764087896309,
+        "level": 3,
+        "xp": 54,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100
+      },
+      {
+        "nome": "suicune",
+        "id": 26,
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\245.png",
+        "data": 1764089452990,
+        "level": 3,
+        "xp": 37,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100
+      },
+      {
+        "nome": "arceus",
+        "id": 27,
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\493.png",
+        "data": 1764090067986,
+        "level": 4,
+        "xp": 7,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100
+      },
+      {
+        "id": 28,
+        "nome": "arceus",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\493.png",
+        "data": 1764169941935,
+        "level": 3,
+        "xp": 15,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100
+      },
+      {
+        "id": 29,
+        "nome": "lunala",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\792.png",
+        "data": 1764776987307,
+        "level": 1,
+        "xp": 0,
+        "treinando": false,
+        "fimTreino": null,
+        "HP": null
+      }
+    ]
+  },
+  "558585326535": {
+    "nome": "PedrinhoXd🦧",
+    "saldo": 19201,
+    "registro": 1763639870257,
+    "lastDaily": 1764868068350,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 1763847455536,
+    "lastChatReward": 1764885638553,
+    "farm_ate": null,
+    "pokemons": [
+      {
+        "id": 177,
+        "nome": "blastoise",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\9.png",
+        "data": 1764533544322,
+        "level": 3,
+        "xp": 143,
+        "treinando": false,
+        "fimTreino": null,
+        "HP": null
+      },
+      {
+        "id": 17,
+        "nome": "squirtle",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\7.png",
+        "data": 1764541816851,
+        "level": 3,
+        "xp": 127,
+        "treinando": false,
+        "fimTreino": null,
+        "HP": null
+      }
+    ]
+  },
+  "558586936125": {
+    "nome": "Cauã Jacaúna",
+    "saldo": 1968,
+    "registro": 1763647113072,
+    "lastDaily": 1764875008417,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 1763676185553,
+    "lastChatReward": 1764875062068,
+    "farm_ate": null,
+    "pokemons": [
+      {
+        "nome": "lunatone",
+        "id": 29,
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\337.png",
+        "data": 1764069677202,
+        "level": 1,
+        "xp": 0,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100
+      },
+      {
+        "nome": "sylveon",
+        "id": 30,
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\700.png",
+        "data": 1764071720352,
+        "level": 1,
+        "xp": 0,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100
+      },
+      {
+        "nome": "poochyena",
+        "id": 31,
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\261.png",
+        "data": 1764080460994,
+        "level": 1,
+        "xp": 0,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100
+      },
+      {
+        "nome": "scrafty",
+        "id": 32,
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\560.png",
+        "data": 1764082588755,
+        "level": 1,
+        "xp": 0,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100
+      },
+      {
+        "id": 14,
+        "nome": "entei",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\244.png",
+        "data": 1764208790933,
+        "level": 4,
+        "xp": 196,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100
+      }
+    ]
+  },
+  "558599505197": {
+    "nome": "Sofia.",
+    "saldo": 4773,
+    "registro": 1763651632392,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 1764703944445,
+    "farm_ate": null,
+    "pokemons": [
+      {
+        "nome": "reshiram",
+        "id": 33,
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\643.png",
+        "data": 1764082694716,
+        "level": 2,
+        "xp": 32,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100,
+        "golpes": [
+          {
+            "nome": "dragon-rage",
+            "nivel": 1,
+            "power": 0,
+            "accuracy": 100,
+            "pp": 10,
+            "type": "dragon"
+          },
+          {
+            "nome": "fire-fang",
+            "nivel": 1,
+            "power": 65,
+            "accuracy": 95,
+            "pp": 15,
+            "type": "fire"
+          }
+        ]
+      },
+      {
+        "nome": "munna",
+        "id": 34,
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\517.png",
+        "data": 1764082822748,
+        "level": 2,
+        "xp": 2,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100
+      },
+      {
+        "nome": "cosmoem",
+        "id": 36,
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\790.png",
+        "data": 1764082981888,
+        "level": 1,
+        "xp": 12,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100
+      },
+      {
+        "nome": "manectric",
+        "id": 37,
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\310.png",
+        "data": 1764083031419,
+        "level": 1,
+        "xp": 15,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100
+      },
+      {
+        "nome": "braviary",
+        "id": 38,
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\628.png",
+        "data": 1764083218391,
+        "level": 1,
+        "xp": 0,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100
+      }
+    ]
+  },
+  "558597389049": {
+    "nome": "Gustavo Alves",
+    "saldo": 244212,
+    "registro": 1763655251313,
+    "lastDaily": 1764865734648,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 1763767699212,
+    "lastChatReward": 1764771304224,
+    "farm_ate": null,
+    "pokemons": [
+      {
+        "nome": "mandibuzz",
+        "id": 40,
+        "imagem": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/630.png",
+        "data": 1764018095680,
+        "level": 1,
+        "xp": 0,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100
+      },
+      {
+        "nome": "cacturne",
+        "id": 41,
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\332.png",
+        "data": 1764084360706,
+        "level": 1,
+        "xp": 0,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100
+      },
+      {
+        "nome": "exeggutor",
+        "id": 42,
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\103.png",
+        "data": 1764102638335,
+        "level": 1,
+        "xp": 0,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100
+      },
+      {
+        "id": 43,
+        "nome": "kyogre",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\382.png",
+        "data": 1764183190306,
+        "level": 4,
+        "xp": 91,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100,
+        "golpes": [
+          {
+            "nome": "water-pulse",
+            "nivel": 1,
+            "power": 60,
+            "accuracy": 100,
+            "pp": 20,
+            "type": "water"
+          }
+        ]
+      },
+      {
+        "id": 44,
+        "nome": "porygon",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\137.png",
+        "data": 1764185525202,
+        "level": 1,
+        "xp": 21,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100
+      },
+      {
+        "id": 45,
+        "nome": "ditto",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\132.png",
+        "data": 1764771284741,
+        "level": 1,
+        "xp": 0,
+        "treinando": false,
+        "fimTreino": null,
+        "HP": null
+      }
+    ]
+  },
+  "558585981353": {
+    "nome": "Abnerprado",
+    "saldo": 13605,
+    "registro": 1763807566072,
+    "lastDaily": 1764437444812,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 1764263385263,
+    "lastChatReward": 1764441209839,
+    "pokemons": [
+      {
+        "nome": "cofagrigus",
+        "id": 44,
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\563.png",
+        "data": 1764070003925,
+        "level": 3,
+        "xp": 149,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100
+      },
+      {
+        "nome": "deino",
+        "id": 46,
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\633.png",
+        "data": 1764071081600,
+        "level": 4,
+        "xp": 78,
+        "treinando": true,
+        "fimTreino": 1764347118127,
+        "hp": 100
+      },
+      {
+        "id": 48,
+        "nome": "porygon",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\137.png",
+        "data": 1764173687065,
+        "level": 2,
+        "xp": 49,
+        "treinando": true,
+        "fimTreino": 1764347131191,
+        "hp": 100
+      },
+      {
+        "id": 49,
+        "nome": "archen",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\566.png",
+        "data": 1764177093913,
+        "level": 3,
+        "xp": 3,
+        "treinando": true,
+        "fimTreino": 1764347076583,
+        "hp": 100
+      },
+      {
+        "id": 51,
+        "nome": "haxorus",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\612.png",
+        "data": 1764181778778,
+        "level": 3,
+        "xp": 16,
+        "treinando": true,
+        "fimTreino": 1764347026727,
+        "hp": 100
+      },
+      {
+        "id": 52,
+        "nome": "yveltal",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\717.png",
+        "data": 1764243187868,
+        "level": 3,
+        "xp": 37,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100
+      }
+    ],
+    "farm_ate": null
+  },
+  "558592000248": {
+    "nome": "Israel 🍃",
+    "saldo": 9529,
+    "registro": 1763987502802,
+    "lastDaily": 1764163408624,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 1764101115749,
+    "lastChatReward": 1764207810588,
+    "farm_ate": null,
+    "pokemons": []
+  },
+  "120164729249903": {
+    "nome": "120164729249903",
+    "saldo": 0,
+    "registro": 1763987519017,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 0,
+    "pokemons": []
+  },
+  "169462531670201": {
+    "nome": "169462531670201",
+    "saldo": 848,
+    "registro": 1763987519017,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 0,
+    "pokemons": []
+  },
+  "242824717050049": {
+    "nome": "242824717050049",
+    "saldo": 1000,
+    "registro": 1763987519017,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 0,
+    "pokemons": []
+  },
+  "1765432942647": {
+    "nome": "1765432942647",
+    "saldo": 1000,
+    "registro": 1763987519017,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 0,
+    "pokemons": []
+  },
+  "5527998801717": {
+    "nome": "Heitor",
+    "saldo": 9458,
+    "registro": 1763988193311,
+    "lastDaily": 1764163427179,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 1764195161239,
+    "farm_ate": null,
+    "pokemons": [
+      {
+        "nome": "zapdos",
+        "id": 53,
+        "imagem": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/145.png",
+        "data": 1764017971536,
+        "level": 1,
+        "xp": 15,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100
+      }
+    ]
+  },
+  "558491089208": {
+    "nome": "Natan",
+    "saldo": 883,
+    "registro": 1763997841261,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 1764084455904,
+    "lastChatReward": 1764093488007,
+    "farm_ate": null,
+    "pokemons": []
+  },
+  "152476271526090": {
+    "nome": "Usuário",
+    "saldo": 2746,
+    "registro": 1764013605352,
+    "lastDaily": 1764172031848,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 1764194043102,
+    "pokemons": [],
+    "farm_ate": null
+  },
+  "96121686851606": {
+    "nome": "96121686851606",
+    "saldo": 1000,
+    "registro": 1764013605352,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 0,
+    "pokemons": []
+  },
+  "68917665988647": {
+    "nome": "68917665988647",
+    "saldo": 1000,
+    "registro": 1764013605352,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 0,
+    "pokemons": []
+  },
+  "77837893672979": {
+    "nome": "77837893672979",
+    "saldo": 68,
+    "registro": 1764013605352,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 0,
+    "pokemons": []
+  },
+  "266528658313302": {
+    "nome": "266528658313302",
+    "saldo": 1000,
+    "registro": 1764013605352,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 0,
+    "pokemons": []
+  },
+  "256602955317271": {
+    "nome": "256602955317271",
+    "saldo": 1000,
+    "registro": 1764013605353,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 0,
+    "pokemons": []
+  },
+  "91783518240988": {
+    "nome": "91783518240988",
+    "saldo": 1000,
+    "registro": 1764013605353,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 0,
+    "pokemons": []
+  },
+  "102293303259312": {
+    "nome": "102293303259312",
+    "saldo": 1000,
+    "registro": 1764013605353,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 0,
+    "pokemons": []
+  },
+  "68410306212070": {
+    "nome": "68410306212070",
+    "saldo": 0,
+    "registro": 1764013605353,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 0,
+    "pokemons": []
+  },
+  "16686115762244": {
+    "nome": "16686115762244",
+    "saldo": 1000,
+    "registro": 1764013605353,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 0,
+    "pokemons": []
+  },
+  "58630682505268": {
+    "nome": "58630682505268",
+    "saldo": 397,
+    "registro": 1764013605353,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 0,
+    "pokemons": []
+  },
+  "246763487252718": {
+    "nome": "246763487252718",
+    "saldo": 0,
+    "registro": 1764013605353,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 0,
+    "pokemons": []
+  },
+  "146862296326239": {
+    "nome": "146862296326239",
+    "saldo": 442,
+    "registro": 1764013605353,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 0,
+    "pokemons": []
+  },
+  "72907237646416": {
+    "nome": "72907237646416",
+    "saldo": 0,
+    "registro": 1764013605353,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 0,
+    "pokemons": []
+  },
+  "275874456850445": {
+    "nome": "275874456850445",
+    "saldo": 1000,
+    "registro": 1764013605353,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 0,
+    "pokemons": []
+  },
+  "22003570454642": {
+    "nome": "22003570454642",
+    "saldo": 1000,
+    "registro": 1764013605353,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 0,
+    "pokemons": []
+  },
+  "558585479580": {
+    "nome": "sálinson😼",
+    "saldo": 17,
+    "registro": 1764014569142,
+    "lastDaily": 1764118127383,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 1764099217399,
+    "lastChatReward": 1764209322948,
+    "farm_ate": 1764209449918,
+    "pokemons": [
+      {
+        "nome": "darkrai",
+        "id": 54,
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\491.png",
+        "data": 1764089558787,
+        "level": 1,
+        "xp": 18,
+        "treinando": true,
+        "fimTreino": 1764118805876,
+        "hp": 100
+      },
+      {
+        "id": 55,
+        "nome": "bunnelby",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\659.png",
+        "data": 1764114013720,
+        "level": 1,
+        "xp": 0,
+        "treinando": true,
+        "fimTreino": 1764193102350,
+        "hp": 100
+      },
+      {
+        "id": 56,
+        "nome": "corviknight",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\823.png",
+        "data": 1764184356266,
+        "level": 1,
+        "xp": 0,
+        "treinando": true,
+        "fimTreino": 1764193337109,
+        "hp": 100
+      },
+      {
+        "id": 57,
+        "nome": "bastiodon",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\411.png",
+        "data": 1764193208305,
+        "level": 1,
+        "xp": 44,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100
+      },
+      {
+        "id": 58,
+        "nome": "zubat",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\41.png",
+        "data": 1764193238437,
+        "level": 1,
+        "xp": 29,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100
+      }
+    ]
+  },
+  "558592957232": {
+    "nome": "Andrade",
+    "saldo": 16554,
+    "registro": 1764014572705,
+    "lastDaily": 1764184121176,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 1764110808278,
+    "lastChatReward": 1764201884638,
+    "pokemons": [
+      {
+        "id": 1,
+        "nome": "onix",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\95.png",
+        "data": 1764184701375,
+        "level": 1,
+        "xp": 11,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100
+      },
+      {
+        "id": 2,
+        "nome": "houndoom",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\229.png",
+        "data": 1764193261349,
+        "level": 1,
+        "xp": 22,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100
+      }
+    ],
+    "farm_ate": null
+  },
+  "558584136063": {
+    "nome": "Tiago Cordeiro",
+    "saldo": 27,
+    "registro": 1764014578974,
+    "lastDaily": 1764118124750,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 1764192013676,
+    "lastChatReward": 1764209017997,
+    "farm_ate": 1764209255418,
+    "pokemons": [
+      {
+        "id": 1,
+        "nome": "pachirisu",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\417.png",
+        "data": 1764117969206,
+        "level": 1,
+        "xp": 24,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100
+      }
+    ]
+  },
+  "558592493985": {
+    "nome": "RoboT",
+    "saldo": 19,
+    "registro": 1764014865094,
+    "lastDaily": 1764158041065,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 1764125519646,
+    "lastChatReward": 1764208428364,
+    "farm_ate": 1764209848270,
+    "pokemons": [
+      {
+        "nome": "fletchling",
+        "id": 55,
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\661.png",
+        "data": 1764069033675,
+        "level": 1,
+        "xp": 0,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100
+      }
+    ]
+  },
+  "558585315781-1563137638": {
+    "nome": "Usuário",
+    "saldo": 23923,
+    "registro": 1764016031789,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 1764886754895,
+    "pokemons": []
+  },
+  "558592200801-1603739587": {
+    "nome": "Usuário",
+    "saldo": 1438,
+    "registro": 1764016087548,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 1764195136694,
+    "pokemons": []
+  },
+  "116775899373801": {
+    "nome": "Usuário",
+    "saldo": 0,
+    "registro": 1764016288593,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 0,
+    "pokemons": []
+  },
+  "230876118053111": {
+    "nome": "Usuário",
+    "saldo": 1000,
+    "registro": 1764017051144,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 0,
+    "pokemons": []
+  },
+  "558586056091": {
+    "nome": "Joao Victor - Filmmaker",
+    "saldo": 23,
+    "registro": 1764017056584,
+    "lastDaily": 1764080868911,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 1764082804923,
+    "lastChatReward": 1764207986700,
+    "pokemons": [
+      {
+        "nome": "stoutland",
+        "id": 56,
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\508.png",
+        "data": 1764082491382,
+        "level": 1,
+        "xp": 0,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100
+      }
+    ],
+    "farm_ate": 1764208866165
+  },
+  "120363144624299359": {
+    "nome": "Usuário",
+    "saldo": 8841,
+    "registro": 1764017154424,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 1764209264830,
+    "pokemons": []
+  },
+  "100188802814112": {
+    "nome": "Usuário",
+    "saldo": 3950,
+    "registro": 1764017488246,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 1764084935425,
+    "pokemons": [],
+    "farm_ate": null
+  },
+  "79452784566427": {
+    "nome": "79452784566427",
+    "saldo": 1000,
+    "registro": 1764018078586,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 0,
+    "pokemons": []
+  },
+  "212004400844908": {
+    "nome": "212004400844908",
+    "saldo": 1000,
+    "registro": 1764018078586,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 0,
+    "pokemons": []
+  },
+  "52948491051242": {
+    "nome": "52948491051242",
+    "saldo": 1000,
+    "registro": 1764018078586,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 0,
+    "pokemons": []
+  },
+  "123596290662591": {
+    "nome": "123596290662591",
+    "saldo": 1000,
+    "registro": 1764018078586,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 0,
+    "pokemons": []
+  },
+  "185500207997140": {
+    "nome": "185500207997140",
+    "saldo": 0,
+    "registro": 1764018078586,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 0,
+    "pokemons": []
+  },
+  "109414358978726": {
+    "nome": "109414358978726",
+    "saldo": 1000,
+    "registro": 1764018078586,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 0,
+    "pokemons": []
+  },
+  "26066190131280": {
+    "nome": "26066190131280",
+    "saldo": 1000,
+    "registro": 1764018078586,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 0,
+    "pokemons": []
+  },
+  "117317115617306": {
+    "nome": "117317115617306",
+    "saldo": 1000,
+    "registro": 1764018078586,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 0,
+    "pokemons": []
+  },
+  "169230351736985": {
+    "nome": "169230351736985",
+    "saldo": 0,
+    "registro": 1764018078586,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 0,
+    "pokemons": []
+  },
+  "115565205147655": {
+    "nome": "Usuário",
+    "saldo": 192,
+    "registro": 1764018078586,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 1764124006928,
+    "pokemons": [
+      {
+        "id": 1,
+        "nome": "simisage",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\512.png",
+        "data": 1764195578878,
+        "level": 1,
+        "xp": 0,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100
+      }
+    ],
+    "farm_ate": 1764124586967
+  },
+  "220203157827827": {
+    "nome": "220203157827827",
+    "saldo": 0,
+    "registro": 1764018078586,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 0,
+    "pokemons": []
+  },
+  "186706624024805": {
+    "nome": "186706624024805",
+    "saldo": 1000,
+    "registro": 1764018078586,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 0,
+    "pokemons": []
+  },
+  "139204336025747": {
+    "nome": "139204336025747",
+    "saldo": 0,
+    "registro": 1764018078586,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 0,
+    "pokemons": []
+  },
+  "251826884624442": {
+    "nome": "Yann Fábio",
+    "saldo": 0,
+    "registro": 1764018078586,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 0,
+    "pokemons": []
+  },
+  "2727623028747": {
+    "nome": "2727623028747",
+    "saldo": 1000,
+    "registro": 1764018078586,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 0,
+    "pokemons": []
+  },
+  "19701031805176": {
+    "nome": "19701031805176",
+    "saldo": 610,
+    "registro": 1764018078586,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 0,
+    "pokemons": []
+  },
+  "11592267776231": {
+    "nome": "11592267776231",
+    "saldo": 1000,
+    "registro": 1764018078586,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 0,
+    "pokemons": []
+  },
+  "120363401838683507": {
+    "nome": "Usuário",
+    "saldo": 2730,
+    "registro": 1764018084359,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 1764198545240,
+    "pokemons": []
+  },
+  "558487965706": {
+    "nome": "Ramon",
+    "saldo": 725,
+    "registro": 1764018109550,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 1764088857288,
+    "pokemons": [
+      {
+        "nome": "duraludon",
+        "id": 57,
+        "imagem": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/884.png",
+        "data": 1764018565795,
+        "level": 1,
+        "xp": 0,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100
+      }
+    ]
+  },
+  "5515997512084": {
+    "nome": "gabrielmartinsantunes46",
+    "saldo": -6353,
+    "registro": 1764018264768,
+    "lastDaily": 1764109471400,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 1764195666753,
+    "lastChatReward": 1764196061744,
+    "pokemons": [
+      {
+        "nome": "lotad",
+        "id": 59,
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\270.png",
+        "data": 1764093486508,
+        "level": 2,
+        "xp": 0,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100
+      },
+      {
+        "nome": "noibat",
+        "id": 60,
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\714.png",
+        "data": 1764093675468,
+        "level": 1,
+        "xp": 28,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100
+      },
+      {
+        "id": 61,
+        "nome": "keldeo-ordinary",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\647.png",
+        "data": 1764109611186,
+        "level": 1,
+        "xp": 0,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100
+      },
+      {
+        "id": 62,
+        "nome": "servine",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\496.png",
+        "data": 1764109766452,
+        "level": 1,
+        "xp": 0,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100
+      },
+      {
+        "id": 63,
+        "nome": "croconaw",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\159.png",
+        "data": 1764110190824,
+        "level": 1,
+        "xp": 0,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100
+      },
+      {
+        "id": 64,
+        "nome": "porygon",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\137.png",
+        "data": 1764118998850,
+        "level": 1,
+        "xp": 0,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100
+      }
+    ],
+    "farm_ate": null
+  },
+  "5515997570038": {
+    "nome": "Miguel",
+    "saldo": 1500,
+    "registro": 1764018494817,
+    "lastDaily": 1764121659889,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 1764194718896,
+    "pokemons": [
+      {
+        "id": 1,
+        "nome": "incineroar",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\727.png",
+        "data": 1764121505820,
+        "level": 1,
+        "xp": 0,
+        "treinando": true,
+        "fimTreino": 1764122085867,
+        "hp": 100
+      },
+      {
+        "id": 2,
+        "nome": "lugia",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\249.png",
+        "data": 1764121763245,
+        "level": 1,
+        "xp": 12,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100
+      },
+      {
+        "id": 3,
+        "nome": "delphox",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\655.png",
+        "data": 1764193249571,
+        "level": 1,
+        "xp": 0,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100
+      }
+    ],
+    "farm_ate": null
+  },
+  "5515997644034": {
+    "nome": "Usuário",
+    "saldo": 34435,
+    "registro": 1764018516908,
+    "lastDaily": 1764090702274,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 1764256331657,
+    "pokemons": [
+      {
+        "nome": "duosion",
+        "id": 62,
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\578.png",
+        "data": 1764087640066,
+        "level": 2,
+        "xp": 7,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100
+      },
+      {
+        "nome": "silicobra",
+        "id": 63,
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\843.png",
+        "data": 1764090994135,
+        "level": 2,
+        "xp": 16,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100
+      },
+      {
+        "id": 64,
+        "nome": "thievul",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\828.png",
+        "data": 1764109832712,
+        "level": 1,
+        "xp": 16,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100
+      },
+      {
+        "id": 65,
+        "nome": "leavanny",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\542.png",
+        "data": 1764110535671,
+        "level": 2,
+        "xp": 4,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100
+      },
+      {
+        "id": 66,
+        "nome": "volcanion",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\721.png",
+        "data": 1764111282386,
+        "level": 5,
+        "xp": 16,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100
+      }
+    ],
+    "farm_ate": 1764258721326
+  },
+  "558588747121": {
+    "nome": "Argeu",
+    "saldo": 20,
+    "registro": 1764067042443,
+    "lastDaily": 1764189282661,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 1764189308491,
+    "pokemons": [],
+    "farm_ate": null
+  },
+  "558588842142": {
+    "nome": "Caio Oliveira",
+    "saldo": 1051,
+    "registro": 1764076759576,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 1764107397187,
+    "pokemons": []
+  },
+  "558589786930": {
+    "nome": "Felipe Assis",
+    "saldo": 1015,
+    "registro": 1764077507802,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 1764077507804,
+    "pokemons": []
+  },
+  "558585030841": {
+    "nome": "Kalil.A.A",
+    "saldo": 1049,
+    "registro": 1764078704143,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 1764804012416,
+    "pokemons": [
+      {
+        "nome": "mewtwo",
+        "id": 64,
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\150.png",
+        "data": 1764080023934,
+        "level": 6,
+        "xp": 151,
+        "treinando": true,
+        "fimTreino": 1764804237239,
+        "hp": 100
+      },
+      {
+        "nome": "dialga",
+        "id": 65,
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\483.png",
+        "data": 1764080469828,
+        "level": 5,
+        "xp": 33,
+        "treinando": true,
+        "fimTreino": 1764804241988,
+        "hp": 100
+      },
+      {
+        "nome": "rayquaza",
+        "id": 66,
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\384.png",
+        "data": 1764080753235,
+        "level": 5,
+        "xp": 85,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100,
+        "golpes": [
+          {
+            "nome": "scary-face",
+            "nivel": 5,
+            "power": 0,
+            "accuracy": 100,
+            "pp": 10,
+            "type": "normal"
+          },
+          {
+            "nome": "twister",
+            "nivel": 1,
+            "power": 40,
+            "accuracy": 100,
+            "pp": 20,
+            "type": "dragon"
+          },
+          {
+            "nome": "dragon-ascent",
+            "nivel": 1,
+            "power": 120,
+            "accuracy": 100,
+            "pp": 5,
+            "type": "flying"
+          }
+        ]
+      },
+      {
+        "id": 69,
+        "nome": "eternatus",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\890.png",
+        "data": 1764113161956,
+        "level": 3,
+        "xp": 135,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100
+      },
+      {
+        "id": 70,
+        "nome": "zekrom",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\644.png",
+        "data": 1764164527839,
+        "level": 4,
+        "xp": 20,
+        "treinando": true,
+        "fimTreino": 1764804317068,
+        "hp": 100
+      }
+    ],
+    "farm_ate": null
+  },
+  "558585953622": {
+    "nome": "Adriel Ricelly",
+    "saldo": 3071,
+    "registro": 1764079238119,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 1764176035430,
+    "pokemons": [],
+    "farm_ate": null
+  },
+  "69075992608947": {
+    "nome": "Usuário",
+    "saldo": 0,
+    "registro": 1764081354591,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 0,
+    "pokemons": []
+  },
+  "556299308893": {
+    "nome": "Gui 🇭🇷7️⃣",
+    "saldo": 1578,
+    "registro": 1764084279067,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 1764123836829,
+    "pokemons": [],
+    "farm_ate": null
+  },
+  "558581856494": {
+    "nome": "João Lucas",
+    "saldo": 765,
+    "registro": 1764084757222,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 1764172953969,
+    "pokemons": []
+  },
+  "558581845835": {
+    "nome": "Álvaro Santos Câmara",
+    "saldo": 1029,
+    "registro": 1764087201796,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 1764087482210,
+    "pokemons": []
+  },
+  "5515997780841": {
+    "nome": "Maycon Douglas",
+    "saldo": 10545,
+    "registro": 1764090297920,
+    "lastDaily": 1764112197541,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 1764090625767,
+    "lastChatReward": 1764206317602,
+    "pokemons": [
+      {
+        "id": 6,
+        "nome": "naganadel",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\804.png",
+        "data": 1764115889763,
+        "level": 3,
+        "xp": 110,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100
+      },
+      {
+        "id": 7,
+        "nome": "malamar",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\687.png",
+        "data": 1764116968338,
+        "level": 3,
+        "xp": 63,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100
+      },
+      {
+        "id": 8,
+        "nome": "eternatus",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\890.png",
+        "data": 1764117574833,
+        "level": 4,
+        "xp": 70,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100
+      },
+      {
+        "id": 9,
+        "nome": "zapdos",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\145.png",
+        "data": 1764122876679,
+        "level": 2,
+        "xp": 97,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100
+      },
+      {
+        "id": 10,
+        "nome": "kommo-o",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\784.png",
+        "data": 1764123333115,
+        "level": 2,
+        "xp": 91,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100
+      },
+      {
+        "id": 11,
+        "nome": "marshadow",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\802.png",
+        "data": 1764197866780,
+        "level": 2,
+        "xp": 12,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100
+      }
+    ],
+    "farm_ate": null
+  },
+  "5515996381552": {
+    "nome": "Yann Fábio",
+    "saldo": 13930,
+    "registro": 1764090468757,
+    "lastDaily": 1764195710452,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 1764119956246,
+    "lastChatReward": 1764198466892,
+    "pokemons": [
+      {
+        "id": 73,
+        "nome": "melmetal",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\809.png",
+        "data": 1764111404013,
+        "level": 2,
+        "xp": 88,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100
+      },
+      {
+        "id": 74,
+        "nome": "xurkitree",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\796.png",
+        "data": 1764118048746,
+        "level": 2,
+        "xp": 48,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100
+      },
+      {
+        "id": 75,
+        "nome": "stakataka",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\805.png",
+        "data": 1764120233877,
+        "level": 2,
+        "xp": 12,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100
+      },
+      {
+        "id": 76,
+        "nome": "giratina-altered",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\487.png",
+        "data": 1764197833454,
+        "level": 1,
+        "xp": 14,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100
+      }
+    ],
+    "farm_ate": null
+  },
+  "5515997958842": {
+    "nome": "Usuário",
+    "saldo": 22253,
+    "registro": 1764091137463,
+    "lastDaily": 1764196785968,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 1764236991900,
+    "pokemons": [
+      {
+        "nome": "flygon",
+        "id": 71,
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\330.png",
+        "data": 1764091414499,
+        "level": 4,
+        "xp": 71,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100
+      },
+      {
+        "nome": "zygarde-50",
+        "id": 74,
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\718.png",
+        "data": 1764093631351,
+        "level": 5,
+        "xp": 70,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100
+      },
+      {
+        "id": 75,
+        "nome": "dragonite",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\149.png",
+        "data": 1764109659200,
+        "level": 3,
+        "xp": 69,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100
+      },
+      {
+        "id": 77,
+        "nome": "celesteela",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\797.png",
+        "data": 1764114823257,
+        "level": 4,
+        "xp": 8,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100
+      },
+      {
+        "id": 78,
+        "nome": "zapdos",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\145.png",
+        "data": 1764118304802,
+        "level": 2,
+        "xp": 99,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100
+      }
+    ],
+    "farm_ate": null
+  },
+  "203186497421423": {
+    "nome": "Usuário",
+    "saldo": 581,
+    "registro": 1764092582726,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 0,
+    "pokemons": []
+  },
+  "252917906952433": {
+    "nome": "Usuário",
+    "saldo": 0,
+    "registro": 1764092750334,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 0,
+    "pokemons": [
+      {
+        "id": 17,
+        "nome": "nidoking",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\34.png",
+        "data": 1764285123474,
+        "level": 1,
+        "xp": 0,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100
+      },
+      {
+        "id": 16,
+        "nome": "gengar",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\94.png",
+        "data": 1764269745569,
+        "level": 2,
+        "xp": 30,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100
+      },
+      {
+        "nome": "taillow",
+        "id": 28,
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\276.png",
+        "data": 1764085705997,
+        "level": 1,
+        "xp": 21,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100
+      }
+    ]
+  },
+  "558597178830": {
+    "nome": "Matheus Braga",
+    "saldo": 0,
+    "registro": 1764105302953,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 1764115198308,
+    "pokemons": []
+  },
+  "5515988316140": {
+    "nome": "Peixoto",
+    "saldo": 17,
+    "registro": 1764109075524,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 1764109075526,
+    "pokemons": []
+  },
+  "202262978793720": {
+    "nome": "Usuário",
+    "saldo": 398,
+    "registro": 1764109469734,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 1764163316973,
+    "pokemons": [
+      {
+        "id": 1,
+        "nome": "cresselia",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\488.png",
+        "data": 1764163326278,
+        "level": 1,
+        "xp": 0,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100
+      },
+      {
+        "id": 2,
+        "nome": "cofagrigus",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\563.png",
+        "data": 1764163453186,
+        "level": 1,
+        "xp": 0,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100
+      },
+      {
+        "id": 3,
+        "nome": "cosmoem",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\790.png",
+        "data": 1764163583975,
+        "level": 1,
+        "xp": 0,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100
+      }
+    ]
+  },
+  "95013753065489": {
+    "nome": "95013753065489",
+    "saldo": 532,
+    "registro": 1764109469735,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 0,
+    "pokemons": []
+  },
+  "239586294947919": {
+    "nome": "239586294947919",
+    "saldo": 0,
+    "registro": 1764109469735,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 0,
+    "pokemons": []
+  },
+  "104488249598185": {
+    "nome": "104488249598185",
+    "saldo": 1000,
+    "registro": 1764109469735,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 0,
+    "pokemons": []
+  },
+  "120363143841030389": {
+    "nome": "Usuário",
+    "saldo": 3504,
+    "registro": 1764109471877,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 1764207202522,
+    "pokemons": []
+  },
+  "5515996823107": {
+    "nome": "Usuário",
+    "saldo": -470,
+    "registro": 1764109610136,
+    "lastDaily": 1764197212337,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 1764199892421,
+    "lastChatReward": 1764199555100,
+    "pokemons": [
+      {
+        "id": 1,
+        "nome": "mesprit",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\481.png",
+        "data": 1764110470165,
+        "level": 1,
+        "xp": 16,
+        "treinando": true,
+        "fimTreino": 1764193004622,
+        "hp": 100
+      },
+      {
+        "id": 2,
+        "nome": "landorus-incarnate",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\645.png",
+        "data": 1764125327874,
+        "level": 1,
+        "xp": 20,
+        "treinando": true,
+        "fimTreino": 1764193010474,
+        "hp": 100
+      },
+      {
+        "id": 3,
+        "nome": "rayquaza",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\384.png",
+        "data": 1764125680039,
+        "level": 3,
+        "xp": 16,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100
+      },
+      {
+        "id": 5,
+        "nome": "zekrom",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\644.png",
+        "data": 1764126021850,
+        "level": 3,
+        "xp": 139,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100
+      },
+      {
+        "id": 6,
+        "nome": "victini",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\494.png",
+        "data": 1764126084787,
+        "level": 1,
+        "xp": 19,
+        "treinando": true,
+        "fimTreino": 1764192852533,
+        "hp": 100
+      }
+    ],
+    "farm_ate": null
+  },
+  "153193044545729": {
+    "nome": "153193044545729",
+    "saldo": 1000,
+    "registro": 1764110429668,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 0,
+    "pokemons": []
+  },
+  "17944440504339": {
+    "nome": "17944440504339",
+    "saldo": 1000,
+    "registro": 1764110429668,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 0,
+    "pokemons": []
+  },
+  "165588320141489": {
+    "nome": "165588320141489",
+    "saldo": 132,
+    "registro": 1764110429668,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 0,
+    "pokemons": []
+  },
+  "120363029190369821": {
+    "nome": "Usuário",
+    "saldo": 1164,
+    "registro": 1764110431658,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 1764111787832,
+    "pokemons": []
+  },
+  "5515991105662": {
+    "nome": "ViC",
+    "saldo": 1806,
+    "registro": 1764110531701,
+    "lastDaily": 1764110780814,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 1764111728621,
+    "pokemons": [
+      {
+        "id": 1,
+        "nome": "snivy",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\495.png",
+        "data": 1764110541534,
+        "level": 1,
+        "xp": 0,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100
+      },
+      {
+        "id": 2,
+        "nome": "flygon",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\330.png",
+        "data": 1764111644505,
+        "level": 1,
+        "xp": 24,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100
+      }
+    ],
+    "farm_ate": 1764112260461
+  },
+  "5515997296562": {
+    "nome": "Pedro\\[T]/",
+    "saldo": 505,
+    "registro": 1764110669071,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 1764110895195,
+    "pokemons": [
+      {
+        "id": 1,
+        "nome": "magcargo",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\219.png",
+        "data": 1764110679098,
+        "level": 1,
+        "xp": 0,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100
+      },
+      {
+        "id": 2,
+        "nome": "mewtwo",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\150.png",
+        "data": 1764110915590,
+        "level": 1,
+        "xp": 17,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100
+      },
+      {
+        "id": 3,
+        "nome": "greninja",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\658.png",
+        "data": 1764111875150,
+        "level": 1,
+        "xp": 0,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100
+      }
+    ]
+  },
+  "5515998275313": {
+    "nome": "Mateus Torres",
+    "saldo": 32,
+    "registro": 1764111068152,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 1764111864212,
+    "pokemons": []
+  },
+  "558581063675": {
+    "nome": "Kauan",
+    "saldo": 1017,
+    "registro": 1764111900298,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 1764111900300,
+    "pokemons": []
+  },
+  "181260622254198": {
+    "nome": "181260622254198",
+    "saldo": 1000,
+    "registro": 1764117917440,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 0,
+    "pokemons": []
+  },
+  "202357837164639": {
+    "nome": "202357837164639",
+    "saldo": 1000,
+    "registro": 1764117917440,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 0,
+    "pokemons": []
+  },
+  "203874078032085": {
+    "nome": "203874078032085",
+    "saldo": 1000,
+    "registro": 1764117917440,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 0,
+    "pokemons": []
+  },
+  "58768138174695": {
+    "nome": "58768138174695",
+    "saldo": 253,
+    "registro": 1764117917440,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 0,
+    "pokemons": []
+  },
+  "183313750876413": {
+    "nome": "183313750876413",
+    "saldo": 0,
+    "registro": 1764117917440,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 0,
+    "pokemons": []
+  },
+  "64072389234932": {
+    "nome": "64072389234932",
+    "saldo": 1000,
+    "registro": 1764117917440,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 0,
+    "pokemons": []
+  },
+  "127698387091475": {
+    "nome": "127698387091475",
+    "saldo": 1000,
+    "registro": 1764117917440,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 0,
+    "pokemons": []
+  },
+  "17386061205683": {
+    "nome": "17386061205683",
+    "saldo": 1000,
+    "registro": 1764117917440,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 0,
+    "pokemons": []
+  },
+  "120363403448408186": {
+    "nome": "Usuário",
+    "saldo": 1645,
+    "registro": 1764117918134,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 1764197584813,
+    "pokemons": []
+  },
+  "56603541770254": {
+    "nome": "Usuário",
+    "saldo": 228,
+    "registro": 1764118000735,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 0,
+    "pokemons": []
+  },
+  "5511913369632": {
+    "nome": "Matheus Rocha",
+    "saldo": 10170,
+    "registro": 1764118194035,
+    "lastDaily": 1764119660470,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 1764174187821,
+    "lastChatReward": 1764207059205,
+    "pokemons": [
+      {
+        "id": 1,
+        "nome": "frogadier",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\657.png",
+        "data": 1764118401801,
+        "level": 1,
+        "xp": 0,
+        "treinando": true,
+        "fimTreino": 1764193012918,
+        "hp": 100
+      },
+      {
+        "id": 2,
+        "nome": "vaporeon",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\134.png",
+        "data": 1764119104402,
+        "level": 1,
+        "xp": 0,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100
+      },
+      {
+        "id": 3,
+        "nome": "venusaur",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\3.png",
+        "data": 1764119621617,
+        "level": 1,
+        "xp": 0,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100
+      },
+      {
+        "id": 4,
+        "nome": "naganadel",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\804.png",
+        "data": 1764168029618,
+        "level": 1,
+        "xp": 30,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100
+      },
+      {
+        "id": 5,
+        "nome": "thievul",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\828.png",
+        "data": 1764194276550,
+        "level": 1,
+        "xp": 0,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100
+      }
+    ],
+    "farm_ate": null
+  },
+  "5515981397321": {
+    "nome": "Usuário",
+    "saldo": 34687,
+    "registro": 1764118827540,
+    "lastDaily": 1764119670629,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 1764120422603,
+    "lastChatReward": 1764256986365,
+    "pokemons": [
+      {
+        "id": 5,
+        "nome": "dialga",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\483.png",
+        "data": 1764121672067,
+        "level": 1,
+        "xp": 88,
+        "treinando": true,
+        "fimTreino": 1764193258008,
+        "hp": 100
+      },
+      {
+        "id": 8,
+        "nome": "regigigas",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\486.png",
+        "data": 1764123974509,
+        "level": 1,
+        "xp": 46,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100
+      },
+      {
+        "id": 9,
+        "nome": "latios",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\381.png",
+        "data": 1764160188461,
+        "level": 1,
+        "xp": 0,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100
+      },
+      {
+        "id": 11,
+        "nome": "palkia",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\484.png",
+        "data": 1764197382814,
+        "level": 1,
+        "xp": 0,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100
+      }
+    ],
+    "farm_ate": null
+  },
+  "5515991396261": {
+    "nome": "Isaac Possobom",
+    "saldo": 1095,
+    "registro": 1764118919391,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 1764174685143,
+    "pokemons": []
+  },
+  "170956945416285": {
+    "nome": "Usuário",
+    "saldo": 0,
+    "registro": 1764118921894,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 0,
+    "pokemons": []
+  },
+  "5515996008618": {
+    "nome": "Guazzelli",
+    "saldo": 1122,
+    "registro": 1764119288956,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 1764207057143,
+    "pokemons": [
+      {
+        "id": 1,
+        "nome": "zubat",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\41.png",
+        "data": 1764207044758,
+        "level": 1,
+        "xp": 0,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100
+      }
+    ]
+  },
+  "5515981380325": {
+    "nome": "André Rozendo",
+    "saldo": 1219,
+    "registro": 1764120834191,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 1764203661815,
+    "pokemons": []
+  },
+  "120363419982245167": {
+    "nome": "Usuário",
+    "saldo": 2189,
+    "registro": 1764121158705,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 1764207045222,
+    "pokemons": []
+  },
+  "558594147032": {
+    "nome": "Ruan",
+    "saldo": 1020,
+    "registro": 1764122345270,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 1764122345272,
+    "pokemons": []
+  },
+  "182222577500218": {
+    "nome": "Usuário",
+    "saldo": 0,
+    "registro": 1764125764512,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 0,
+    "pokemons": []
+  },
+  "180221206646915": {
+    "nome": "Usuário",
+    "saldo": 331,
+    "registro": 1764160261551,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 0,
+    "pokemons": []
+  },
+  "9002536685750": {
+    "nome": "9002536685750",
+    "saldo": 1000,
+    "registro": 1764169174656,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 0,
+    "pokemons": []
+  },
+  "11661003980854": {
+    "nome": "11661003980854",
+    "saldo": 1000,
+    "registro": 1764169174656,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 0,
+    "pokemons": []
+  },
+  "239805589905413": {
+    "nome": "239805589905413",
+    "saldo": 1000,
+    "registro": 1764169174656,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 0,
+    "pokemons": []
+  },
+  "130154823213173": {
+    "nome": "130154823213173",
+    "saldo": 1000,
+    "registro": 1764169674889,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 0,
+    "pokemons": []
+  },
+  "105385864224769": {
+    "nome": "105385864224769",
+    "saldo": 1000,
+    "registro": 1764169674889,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 0,
+    "pokemons": []
+  },
+  "95898667372752": {
+    "nome": "95898667372752",
+    "saldo": 1000,
+    "registro": 1764169674889,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 0,
+    "pokemons": []
+  },
+  "280418498650317": {
+    "nome": "280418498650317",
+    "saldo": 1000,
+    "registro": 1764169674889,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 0,
+    "pokemons": []
+  },
+  "174225482633399": {
+    "nome": "174225482633399",
+    "saldo": 1000,
+    "registro": 1764169674889,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 0,
+    "pokemons": []
+  },
+  "136271242490000": {
+    "nome": "136271242490000",
+    "saldo": 1000,
+    "registro": 1764169674889,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 0,
+    "pokemons": []
+  },
+  "209560061083713": {
+    "nome": "209560061083713",
+    "saldo": 1000,
+    "registro": 1764169674889,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 0,
+    "pokemons": []
+  },
+  "29935972384919": {
+    "nome": "Usuário",
+    "saldo": 1000,
+    "registro": 1764174547782,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 0,
+    "pokemons": []
+  },
+  "240840391798922": {
+    "nome": "Usuário",
+    "saldo": 0,
+    "registro": 1764183318337,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 1764192743189,
+    "pokemons": []
+  },
+  "159128639004706": {
+    "nome": "Usuário",
+    "saldo": 1000,
+    "registro": 1764184153775,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 0,
+    "pokemons": []
+  },
+  "558598197847": {
+    "nome": "Luis",
+    "saldo": 3002,
+    "registro": 1764277487014,
+    "lastDaily": 1764280845275,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 1764512540442,
+    "pokemons": [
+      {
+        "id": 1,
+        "nome": "regigigas",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\486.png",
+        "data": 1764277795857,
+        "level": 2,
+        "xp": 87,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100
+      },
+      {
+        "id": 7,
+        "nome": "deoxys-normal",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\386.png",
+        "data": 1764282386207,
+        "level": 1,
+        "xp": 0,
+        "treinando": true,
+        "fimTreino": 1764282772095,
+        "hp": 100
+      },
+      {
+        "id": 9,
+        "nome": "regieleki",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\894.png",
+        "data": 1764284011826,
+        "level": 1,
+        "xp": 0,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100
+      },
+      {
+        "id": 10,
+        "nome": "latias",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\380.png",
+        "data": 1764284176128,
+        "level": 1,
+        "xp": 22,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100,
+        "golpes": [
+          {
+            "nome": "psywave",
+            "nivel": 1,
+            "power": 0,
+            "accuracy": 100,
+            "pp": 15,
+            "type": "psychic"
+          }
+        ]
+      },
+      {
+        "id": 11,
+        "nome": "mew",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\151.png",
+        "data": 1764284280405,
+        "level": 1,
+        "xp": 22,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100
+      },
+      {
+        "id": 12,
+        "nome": "darkrai",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\491.png",
+        "data": 1764286977748,
+        "level": 1,
+        "xp": 0,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100
+      },
+      {
+        "id": 1,
+        "nome": "registeel",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\379.png",
+        "data": 1764281344804,
+        "level": 2,
+        "xp": 31,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100
+      },
+      {
+        "id": 10,
+        "nome": "zapdos",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\145.png",
+        "data": 1764333444303,
+        "level": 1,
+        "xp": 0,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100
+      },
+      {
+        "id": 8,
+        "nome": "tapu-bulu",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\787.png",
+        "data": 1764285858230,
+        "level": 2,
+        "xp": 54,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100
+      },
+      {
+        "id": 12,
+        "nome": "xerneas",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\716.png",
+        "data": 1764417462517,
+        "level": 1,
+        "xp": 0,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100,
+        "golpes": [
+          {
+            "nome": "tackle",
+            "nivel": 1,
+            "power": 40,
+            "accuracy": 100,
+            "pp": 35,
+            "type": "normal"
+          }
+        ]
+      },
+      {
+        "id": 1,
+        "nome": "deoxys-normal",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\386.png",
+        "data": 1764281527762,
+        "level": 7,
+        "xp": 208,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100,
+        "golpes": [
+          {
+            "nome": "wrap",
+            "nivel": 1,
+            "power": 15,
+            "accuracy": 90,
+            "pp": 20,
+            "type": "normal"
+          },
+          {
+            "nome": "leer",
+            "nivel": 1,
+            "power": 0,
+            "accuracy": 100,
+            "pp": 30,
+            "type": "normal"
+          }
+        ]
+      },
+      {
+        "id": 13,
+        "nome": "absol",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\359.png",
+        "data": 1764418092650,
+        "level": 1,
+        "xp": 0,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100,
+        "golpes": [
+          {
+            "nome": "scratch",
+            "nivel": 1,
+            "power": 40,
+            "accuracy": 100,
+            "pp": 35,
+            "type": "normal"
+          },
+          {
+            "nome": "feint",
+            "nivel": 1,
+            "power": 30,
+            "accuracy": 100,
+            "pp": 10,
+            "type": "normal"
+          }
+        ]
+      },
+      {
+        "id": 13,
+        "nome": "centiskorch",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\851.png",
+        "data": 1764418264868,
+        "level": 1,
+        "xp": 0,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100,
+        "golpes": [
+          {
+            "nome": "wrap",
+            "nivel": 1,
+            "power": 15,
+            "accuracy": 90,
+            "pp": 20,
+            "type": "normal"
+          },
+          {
+            "nome": "bite",
+            "nivel": 1,
+            "power": 60,
+            "accuracy": 100,
+            "pp": 25,
+            "type": "dark"
+          },
+          {
+            "nome": "ember",
+            "nivel": 1,
+            "power": 40,
+            "accuracy": 100,
+            "pp": 25,
+            "type": "fire"
+          },
+          {
+            "nome": "smokescreen",
+            "nivel": 1,
+            "power": 0,
+            "accuracy": 100,
+            "pp": 20,
+            "type": "normal"
+          }
+        ]
+      },
+      {
+        "id": 13,
+        "nome": "zapdos",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\145.png",
+        "data": 1764418340559,
+        "level": 1,
+        "xp": 0,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100,
+        "golpes": [
+          {
+            "nome": "peck",
+            "nivel": 1,
+            "power": 35,
+            "accuracy": 100,
+            "pp": 35,
+            "type": "flying"
+          }
+        ]
+      },
+      {
+        "id": 11,
+        "nome": "mewtwo",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\150.png",
+        "data": 1764350537788,
+        "level": 2,
+        "xp": 73,
+        "treinando": false,
+        "fimTreino": null,
+        "golpes": [
+          {
+            "nome": "disable",
+            "nivel": 1,
+            "power": 0,
+            "accuracy": 100,
+            "pp": 20,
+            "type": "normal"
+          },
+          {
+            "nome": "confusion",
+            "nivel": 1,
+            "power": 50,
+            "accuracy": 100,
+            "pp": 25,
+            "type": "psychic"
+          },
+          {
+            "nome": "teleport",
+            "nivel": 1,
+            "power": 0,
+            "accuracy": 100,
+            "pp": 20,
+            "type": "psychic"
+          },
+          {
+            "nome": "confuse-ray",
+            "nivel": 1,
+            "power": 0,
+            "accuracy": 100,
+            "pp": 10,
+            "type": "ghost"
+          }
+        ],
+        "hp": 100,
+        "dead": true
+      },
+      {
+        "id": 10,
+        "nome": "arceus",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\493.png",
+        "data": 1764330047038,
+        "level": 5,
+        "xp": 91,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100,
+        "golpes": [
+          {
+            "nome": "seismic-toss",
+            "nivel": 1,
+            "power": 0,
+            "accuracy": 100,
+            "pp": 20,
+            "type": "fighting"
+          },
+          {
+            "nome": "quick-attack",
+            "nivel": 1,
+            "power": 40,
+            "accuracy": 100,
+            "pp": 30,
+            "type": "normal"
+          },
+          {
+            "nome": "cosmic-power",
+            "nivel": 1,
+            "power": 0,
+            "accuracy": 100,
+            "pp": 20,
+            "type": "psychic"
+          },
+          {
+            "nome": "natural-gift",
+            "nivel": 1,
+            "power": 0,
+            "accuracy": 100,
+            "pp": 15,
+            "type": "normal"
+          }
+        ]
+      },
+      {
+        "id": 9,
+        "nome": "necrozma",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\800.png",
+        "data": 1764287481037,
+        "level": 3,
+        "xp": 147,
+        "treinando": false,
+        "fimTreino": null,
+        "golpes": [
+          {
+            "nome": "confusion",
+            "nivel": 1,
+            "power": 50,
+            "accuracy": 100,
+            "pp": 25,
+            "type": "psychic"
+          },
+          {
+            "nome": "metal-claw",
+            "nivel": 1,
+            "power": 50,
+            "accuracy": 95,
+            "pp": 35,
+            "type": "steel"
+          },
+          {
+            "nome": "morning-sun",
+            "nivel": 1,
+            "power": 0,
+            "accuracy": 100,
+            "pp": 5,
+            "type": "normal"
+          },
+          {
+            "nome": "moonlight",
+            "nivel": 1,
+            "power": 0,
+            "accuracy": 100,
+            "pp": 5,
+            "type": "fairy"
+          }
+        ],
+        "hp": 100,
+        "dead": true
+      },
+      {
+        "id": 8,
+        "nome": "greninja",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\658.png",
+        "data": 1764285355025,
+        "level": 6,
+        "xp": 100,
+        "treinando": false,
+        "fimTreino": null,
+        "golpes": [
+          {
+            "nome": "bubble",
+            "nivel": 5,
+            "power": 40,
+            "accuracy": 100,
+            "pp": 30,
+            "type": "water"
+          },
+          {
+            "nome": "pound",
+            "nivel": 1,
+            "power": 40,
+            "accuracy": 100,
+            "pp": 35,
+            "type": "normal"
+          },
+          {
+            "nome": "growl",
+            "nivel": 1,
+            "power": 0,
+            "accuracy": 100,
+            "pp": 40,
+            "type": "normal"
+          },
+          {
+            "nome": "water-gun",
+            "nivel": 1,
+            "power": 40,
+            "accuracy": 100,
+            "pp": 25,
+            "type": "water"
+          }
+        ],
+        "hp": 100,
+        "dead": false
+      },
+      {
+        "id": 16,
+        "nome": "groudon",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\383.png",
+        "data": 1764420179189,
+        "level": 1,
+        "xp": 0,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100,
+        "golpes": [
+          {
+            "nome": "mud-shot",
+            "nivel": 1,
+            "power": 55,
+            "accuracy": 95,
+            "pp": 15,
+            "type": "ground"
+          }
+        ]
+      },
+      {
+        "id": 16,
+        "nome": "victreebel",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\71.png",
+        "data": 1764420332657,
+        "level": 1,
+        "xp": 0,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100,
+        "golpes": [
+          {
+            "nome": "swords-dance",
+            "nivel": 1,
+            "power": 0,
+            "accuracy": 100,
+            "pp": 20,
+            "type": "normal"
+          },
+          {
+            "nome": "slam",
+            "nivel": 1,
+            "power": 80,
+            "accuracy": 75,
+            "pp": 20,
+            "type": "normal"
+          },
+          {
+            "nome": "vine-whip",
+            "nivel": 1,
+            "power": 45,
+            "accuracy": 100,
+            "pp": 25,
+            "type": "grass"
+          },
+          {
+            "nome": "acid",
+            "nivel": 1,
+            "power": 40,
+            "accuracy": 100,
+            "pp": 30,
+            "type": "poison"
+          }
+        ]
+      },
+      {
+        "id": 16,
+        "nome": "simisear",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\514.png",
+        "data": 1764421267314,
+        "level": 1,
+        "xp": 0,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100
+      },
+      {
+        "id": 16,
+        "nome": "arctozolt",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\881.png",
+        "data": 1764421353944,
+        "level": 1,
+        "xp": 0,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100,
+        "golpes": [
+          {
+            "nome": "thunder-shock",
+            "nivel": 1,
+            "power": 40,
+            "accuracy": 100,
+            "pp": 30,
+            "type": "electric"
+          },
+          {
+            "nome": "powder-snow",
+            "nivel": 1,
+            "power": 40,
+            "accuracy": 100,
+            "pp": 25,
+            "type": "ice"
+          }
+        ]
+      },
+      {
+        "id": 16,
+        "nome": "swalot",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\317.png",
+        "data": 1764421496087,
+        "level": 1,
+        "xp": 0,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100
+      },
+      {
+        "id": 14,
+        "nome": "regigigas",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\486.png",
+        "data": 1764419158526,
+        "level": 2,
+        "xp": 48,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100,
+        "golpes": [
+          {
+            "nome": "pound",
+            "nivel": 1,
+            "power": 40,
+            "accuracy": 100,
+            "pp": 35,
+            "type": "normal"
+          },
+          {
+            "nome": "fire-punch",
+            "nivel": 1,
+            "power": 75,
+            "accuracy": 100,
+            "pp": 15,
+            "type": "fire"
+          },
+          {
+            "nome": "ice-punch",
+            "nivel": 1,
+            "power": 75,
+            "accuracy": 100,
+            "pp": 15,
+            "type": "ice"
+          },
+          {
+            "nome": "thunder-punch",
+            "nivel": 1,
+            "power": 75,
+            "accuracy": 100,
+            "pp": 15,
+            "type": "electric"
+          }
+        ]
+      },
+      {
+        "id": 17,
+        "nome": "zacian",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\888.png",
+        "data": 1764422013461,
+        "level": 1,
+        "xp": 0,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100,
+        "golpes": [
+          {
+            "nome": "bite",
+            "nivel": 1,
+            "power": 60,
+            "accuracy": 100,
+            "pp": 25,
+            "type": "dark"
+          },
+          {
+            "nome": "quick-attack",
+            "nivel": 1,
+            "power": 40,
+            "accuracy": 100,
+            "pp": 30,
+            "type": "normal"
+          },
+          {
+            "nome": "metal-claw",
+            "nivel": 1,
+            "power": 50,
+            "accuracy": 95,
+            "pp": 35,
+            "type": "steel"
+          },
+          {
+            "nome": "howl",
+            "nivel": 1,
+            "power": 0,
+            "accuracy": 100,
+            "pp": 40,
+            "type": "normal"
+          }
+        ]
+      },
+      {
+        "id": 17,
+        "nome": "haxorus",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\612.png",
+        "data": 1764422195937,
+        "level": 1,
+        "xp": 0,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100,
+        "golpes": [
+          {
+            "nome": "scratch",
+            "nivel": 1,
+            "power": 40,
+            "accuracy": 100,
+            "pp": 35,
+            "type": "normal"
+          },
+          {
+            "nome": "bite",
+            "nivel": 1,
+            "power": 60,
+            "accuracy": 100,
+            "pp": 25,
+            "type": "dark"
+          }
+        ]
+      },
+      {
+        "id": 17,
+        "nome": "suicune",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\245.png",
+        "data": 1764422338876,
+        "level": 1,
+        "xp": 0,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100,
+        "golpes": [
+          {
+            "nome": "leer",
+            "nivel": 1,
+            "power": 0,
+            "accuracy": 100,
+            "pp": 30,
+            "type": "normal"
+          },
+          {
+            "nome": "extreme-speed",
+            "nivel": 1,
+            "power": 80,
+            "accuracy": 100,
+            "pp": 5,
+            "type": "normal"
+          },
+          {
+            "nome": "sheer-cold",
+            "nivel": 1,
+            "power": 0,
+            "accuracy": 30,
+            "pp": 5,
+            "type": "ice"
+          }
+        ]
+      },
+      {
+        "id": 17,
+        "nome": "magcargo",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\219.png",
+        "data": 1764422835934,
+        "level": 1,
+        "xp": 0,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100,
+        "golpes": [
+          {
+            "nome": "smog",
+            "nivel": 1,
+            "power": 30,
+            "accuracy": 70,
+            "pp": 20,
+            "type": "poison"
+          },
+          {
+            "nome": "yawn",
+            "nivel": 1,
+            "power": 0,
+            "accuracy": 100,
+            "pp": 10,
+            "type": "normal"
+          }
+        ]
+      },
+      {
+        "id": 12,
+        "nome": "glaceon",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\471.png",
+        "data": 1764417951360,
+        "level": 4,
+        "xp": 118,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100,
+        "golpes": [
+          {
+            "nome": "tackle",
+            "nivel": 1,
+            "power": 40,
+            "accuracy": 100,
+            "pp": 35,
+            "type": "normal"
+          },
+          {
+            "nome": "take-down",
+            "nivel": 1,
+            "power": 90,
+            "accuracy": 85,
+            "pp": 20,
+            "type": "normal"
+          },
+          {
+            "nome": "tail-whip",
+            "nivel": 1,
+            "power": 0,
+            "accuracy": 100,
+            "pp": 30,
+            "type": "normal"
+          },
+          {
+            "nome": "growl",
+            "nivel": 1,
+            "power": 0,
+            "accuracy": 100,
+            "pp": 40,
+            "type": "normal"
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "nome": "zacian",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\888.png",
+        "data": 1764283342317,
+        "level": 6,
+        "xp": 64,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100,
+        "golpes": [
+          {
+            "nome": "bite",
+            "nivel": 1,
+            "power": 60,
+            "accuracy": 100,
+            "pp": 25,
+            "type": "dark"
+          },
+          {
+            "nome": "quick-attack",
+            "nivel": 1,
+            "power": 40,
+            "accuracy": 100,
+            "pp": 30,
+            "type": "normal"
+          },
+          {
+            "nome": "metal-claw",
+            "nivel": 1,
+            "power": 50,
+            "accuracy": 95,
+            "pp": 35,
+            "type": "steel"
+          },
+          {
+            "nome": "howl",
+            "nivel": 1,
+            "power": 0,
+            "accuracy": 100,
+            "pp": 40,
+            "type": "normal"
+          }
+        ]
+      },
+      {
+        "id": 18,
+        "nome": "lycanroc-midday",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\745.png",
+        "data": 1764437008284,
+        "level": 1,
+        "xp": 0,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100,
+        "golpes": [
+          {
+            "nome": "tackle",
+            "nivel": 1,
+            "power": 40,
+            "accuracy": 100,
+            "pp": 35,
+            "type": "normal"
+          },
+          {
+            "nome": "leer",
+            "nivel": 1,
+            "power": 0,
+            "accuracy": 100,
+            "pp": 30,
+            "type": "normal"
+          },
+          {
+            "nome": "quick-attack",
+            "nivel": 1,
+            "power": 40,
+            "accuracy": 100,
+            "pp": 30,
+            "type": "normal"
+          },
+          {
+            "nome": "double-team",
+            "nivel": 1,
+            "power": 0,
+            "accuracy": 100,
+            "pp": 15,
+            "type": "normal"
+          }
+        ]
+      },
+      {
+        "id": 12,
+        "nome": "caterpie",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\10.png",
+        "data": 1764455403315,
+        "level": 1,
+        "xp": 0,
+        "treinando": false,
+        "fimTreino": null,
+        "HP": null
+      },
+      {
+        "id": 12,
+        "nome": "clawitzer",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\693.png",
+        "data": 1764455467713,
+        "level": 1,
+        "xp": 0,
+        "treinando": false,
+        "fimTreino": null,
+        "HP": null,
+        "golpes": [
+          {
+            "nome": "water-gun",
+            "nivel": 1,
+            "power": 40,
+            "accuracy": 100,
+            "pp": 25,
+            "type": "water"
+          },
+          {
+            "nome": "splash",
+            "nivel": 1,
+            "power": 0,
+            "accuracy": 100,
+            "pp": 40,
+            "type": "normal"
+          },
+          {
+            "nome": "heal-pulse",
+            "nivel": 1,
+            "power": 0,
+            "accuracy": 100,
+            "pp": 10,
+            "type": "psychic"
+          }
+        ]
+      },
+      {
+        "id": 12,
+        "nome": "zoroark",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\571.png",
+        "data": 1764455317670,
+        "level": 1,
+        "xp": 0,
+        "treinando": false,
+        "fimTreino": null,
+        "HP": null,
+        "golpes": [
+          {
+            "nome": "scratch",
+            "nivel": 1,
+            "power": 40,
+            "accuracy": 100,
+            "pp": 35,
+            "type": "normal"
+          },
+          {
+            "nome": "leer",
+            "nivel": 1,
+            "power": 0,
+            "accuracy": 100,
+            "pp": 30,
+            "type": "normal"
+          },
+          {
+            "nome": "u-turn",
+            "nivel": 1,
+            "power": 70,
+            "accuracy": 100,
+            "pp": 20,
+            "type": "bug"
+          }
+        ]
+      },
+      {
+        "id": 18,
+        "nome": "eternatus",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\890.png",
+        "data": 1764512653462,
+        "level": 1,
+        "xp": 0,
+        "treinando": false,
+        "fimTreino": null,
+        "HP": null,
+        "golpes": [
+          {
+            "nome": "agility",
+            "nivel": 1,
+            "power": 0,
+            "accuracy": 100,
+            "pp": 30,
+            "type": "psychic"
+          },
+          {
+            "nome": "confuse-ray",
+            "nivel": 1,
+            "power": 0,
+            "accuracy": 100,
+            "pp": 10,
+            "type": "ghost"
+          },
+          {
+            "nome": "poison-tail",
+            "nivel": 1,
+            "power": 50,
+            "accuracy": 100,
+            "pp": 25,
+            "type": "poison"
+          },
+          {
+            "nome": "dragon-tail",
+            "nivel": 1,
+            "power": 60,
+            "accuracy": 90,
+            "pp": 10,
+            "type": "dragon"
+          }
+        ]
+      },
+      {
+        "id": 18,
+        "nome": "falinks",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\870.png",
+        "data": 1764513765175,
+        "level": 1,
+        "xp": 0,
+        "treinando": false,
+        "fimTreino": null,
+        "HP": null
+      },
+      {
+        "id": 12,
+        "nome": "lunala",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\792.png",
+        "data": 1764513786244,
+        "level": 1,
+        "xp": 0,
+        "treinando": false,
+        "fimTreino": null,
+        "HP": null,
+        "golpes": [
+          {
+            "nome": "confusion",
+            "nivel": 1,
+            "power": 50,
+            "accuracy": 100,
+            "pp": 25,
+            "type": "psychic"
+          },
+          {
+            "nome": "hypnosis",
+            "nivel": 1,
+            "power": 0,
+            "accuracy": 60,
+            "pp": 20,
+            "type": "psychic"
+          },
+          {
+            "nome": "teleport",
+            "nivel": 1,
+            "power": 0,
+            "accuracy": 100,
+            "pp": 20,
+            "type": "psychic"
+          },
+          {
+            "nome": "cosmic-power",
+            "nivel": 1,
+            "power": 0,
+            "accuracy": 100,
+            "pp": 20,
+            "type": "psychic"
+          }
+        ]
+      },
+      {
+        "id": 18,
+        "nome": "tyrantrum",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\697.png",
+        "data": 1764527164482,
+        "level": 1,
+        "xp": 0,
+        "treinando": false,
+        "fimTreino": null,
+        "HP": null
+      }
+    ],
+    "farm_ate": null
+  },
+  "38371472740429": {
+    "nome": "38371472740429",
+    "saldo": 1000,
+    "registro": 1764278148195,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 0,
+    "pokemons": []
+  },
+  "104698669441206": {
+    "nome": "104698669441206",
+    "saldo": 1000,
+    "registro": 1764278148195,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 0,
+    "pokemons": []
+  },
+  "57110280847455": {
+    "nome": "57110280847455",
+    "saldo": 1000,
+    "registro": 1764278148195,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 0,
+    "pokemons": []
+  },
+  "110011309109335": {
+    "nome": "110011309109335",
+    "saldo": 1000,
+    "registro": 1764278148195,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 0,
+    "pokemons": []
+  },
+  "251698069123254": {
+    "nome": "251698069123254",
+    "saldo": 1000,
+    "registro": 1764278148195,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 0,
+    "pokemons": []
+  },
+  "236988410118379": {
+    "nome": "Lain bot",
+    "saldo": 1029,
+    "registro": 1764278148195,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 1764299921439,
+    "pokemons": []
+  },
+  "58918931812501": {
+    "nome": "Usuário",
+    "saldo": 1024,
+    "registro": 1764278148195,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 1764280718523,
+    "pokemons": []
+  },
+  "79916506828833": {
+    "nome": "79916506828833",
+    "saldo": 1000,
+    "registro": 1764278148195,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 0,
+    "pokemons": []
+  },
+  "30614879207489": {
+    "nome": "30614879207489",
+    "saldo": 1000,
+    "registro": 1764278148195,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 0,
+    "pokemons": []
+  },
+  "178348634448015": {
+    "nome": "178348634448015",
+    "saldo": 1000,
+    "registro": 1764278148195,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 0,
+    "pokemons": []
+  },
+  "32143686267014": {
+    "nome": "32143686267014",
+    "saldo": 1000,
+    "registro": 1764278148195,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 0,
+    "pokemons": []
+  },
+  "120363422365621009": {
+    "nome": "Usuário",
+    "saldo": 1066,
+    "registro": 1764278148854,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 1764278601981,
+    "pokemons": []
+  },
+  "558588864910": {
+    "nome": "Figueiredo",
+    "saldo": 28546,
+    "registro": 1764278237070,
+    "lastDaily": 1764280817301,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 1764528896407,
+    "pokemons": [
+      {
+        "id": 4,
+        "nome": "mewtwo",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\150.png",
+        "data": 1764282740820,
+        "level": 8,
+        "xp": 271,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100,
+        "golpes": [
+          {
+            "nome": "ancient-power",
+            "nivel": 8,
+            "power": 60,
+            "accuracy": 100,
+            "pp": 5,
+            "type": "rock"
+          },
+          {
+            "nome": "disable",
+            "nivel": 1,
+            "power": 0,
+            "accuracy": 100,
+            "pp": 20,
+            "type": "normal"
+          },
+          {
+            "nome": "confusion",
+            "nivel": 1,
+            "power": 50,
+            "accuracy": 100,
+            "pp": 25,
+            "type": "psychic"
+          },
+          {
+            "nome": "teleport",
+            "nivel": 1,
+            "power": 0,
+            "accuracy": 100,
+            "pp": 20,
+            "type": "psychic"
+          }
+        ]
+      },
+      {
+        "id": 18,
+        "nome": "groudon",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\383.png",
+        "data": 1764185021853,
+        "level": 7,
+        "xp": 230,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100,
+        "golpes": [
+          {
+            "nome": "scary-face",
+            "nivel": 5,
+            "power": 0,
+            "accuracy": 100,
+            "pp": 10,
+            "type": "normal"
+          },
+          {
+            "nome": "mud-shot",
+            "nivel": 1,
+            "power": 55,
+            "accuracy": 95,
+            "pp": 15,
+            "type": "ground"
+          }
+        ]
+      },
+      {
+        "id": 10,
+        "nome": "charizard",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\6.png",
+        "data": 1764348945736,
+        "level": 9,
+        "xp": 430,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100,
+        "golpes": [
+          {
+            "nome": "growl",
+            "nivel": 4,
+            "power": 0,
+            "accuracy": 100,
+            "pp": 40,
+            "type": "normal"
+          },
+          {
+            "nome": "scratch",
+            "nivel": 1,
+            "power": 40,
+            "accuracy": 100,
+            "pp": 35,
+            "type": "normal"
+          },
+          {
+            "nome": "counter",
+            "nivel": 1,
+            "power": 0,
+            "accuracy": 100,
+            "pp": 20,
+            "type": "fighting"
+          },
+          {
+            "nome": "crunch",
+            "nivel": 1,
+            "power": 80,
+            "accuracy": 100,
+            "pp": 15,
+            "type": "dark"
+          }
+        ]
+      },
+      {
+        "id": 11,
+        "nome": "zygarde-50",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\718.png",
+        "data": 1764441102127,
+        "level": 3,
+        "xp": 89,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100,
+        "golpes": [
+          {
+            "nome": "bite",
+            "nivel": 1,
+            "power": 60,
+            "accuracy": 100,
+            "pp": 25,
+            "type": "dark"
+          },
+          {
+            "nome": "dragon-breath",
+            "nivel": 1,
+            "power": 60,
+            "accuracy": 100,
+            "pp": 20,
+            "type": "dragon"
+          },
+          {
+            "nome": "bulldoze",
+            "nivel": 1,
+            "power": 60,
+            "accuracy": 100,
+            "pp": 20,
+            "type": "ground"
+          },
+          {
+            "nome": "thousand-arrows",
+            "nivel": 1,
+            "power": 90,
+            "accuracy": 100,
+            "pp": 10,
+            "type": "ground"
+          }
+        ]
+      },
+      {
+        "id": 13,
+        "nome": "entei",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\244.png",
+        "data": 1764462211098,
+        "level": 7,
+        "xp": 1141,
+        "treinando": false,
+        "fimTreino": null,
+        "HP": null,
+        "golpes": [
+          {
+            "nome": "leer",
+            "nivel": 1,
+            "power": 0,
+            "accuracy": 100,
+            "pp": 30,
+            "type": "normal"
+          },
+          {
+            "nome": "smokescreen",
+            "nivel": 1,
+            "power": 0,
+            "accuracy": 100,
+            "pp": 20,
+            "type": "normal"
+          },
+          {
+            "nome": "sacred-fire",
+            "nivel": 1,
+            "power": 100,
+            "accuracy": 95,
+            "pp": 5,
+            "type": "fire"
+          },
+          {
+            "nome": "extreme-speed",
+            "nivel": 1,
+            "power": 80,
+            "accuracy": 100,
+            "pp": 5,
+            "type": "normal"
+          }
+        ]
+      }
+    ],
+    "farm_ate": null
+  },
+  "558598488771": {
+    "nome": "Tavares",
+    "saldo": 19,
+    "registro": 1764278416863,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 1764527950287,
+    "pokemons": [
+      {
+        "id": 1,
+        "nome": "torracat",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\726.png",
+        "data": 1764340054079,
+        "level": 1,
+        "xp": 0,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100
+      },
+      {
+        "id": 12,
+        "nome": "salamence",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\373.png",
+        "data": 1764456032621,
+        "level": 1,
+        "xp": 50,
+        "treinando": false,
+        "fimTreino": null,
+        "HP": null,
+        "golpes": [
+          {
+            "nome": "rage",
+            "nivel": 1,
+            "power": 20,
+            "accuracy": 100,
+            "pp": 20,
+            "type": "normal"
+          },
+          {
+            "nome": "roost",
+            "nivel": 1,
+            "power": 0,
+            "accuracy": 100,
+            "pp": 5,
+            "type": "flying"
+          },
+          {
+            "nome": "thunder-fang",
+            "nivel": 1,
+            "power": 65,
+            "accuracy": 95,
+            "pp": 15,
+            "type": "electric"
+          },
+          {
+            "nome": "fire-fang",
+            "nivel": 1,
+            "power": 65,
+            "accuracy": 95,
+            "pp": 15,
+            "type": "fire"
+          }
+        ]
+      },
+      {
+        "id": 13,
+        "nome": "thundurus-incarnate",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\642.png",
+        "data": 1764457456040,
+        "level": 1,
+        "xp": 0,
+        "treinando": false,
+        "fimTreino": null,
+        "HP": null,
+        "golpes": [
+          {
+            "nome": "tackle",
+            "nivel": 1,
+            "power": 40,
+            "accuracy": 100,
+            "pp": 35,
+            "type": "normal"
+          },
+          {
+            "nome": "thunder-shock",
+            "nivel": 1,
+            "power": 40,
+            "accuracy": 100,
+            "pp": 30,
+            "type": "electric"
+          },
+          {
+            "nome": "astonish",
+            "nivel": 1,
+            "power": 30,
+            "accuracy": 100,
+            "pp": 15,
+            "type": "ghost"
+          }
+        ]
+      },
+      {
+        "id": 14,
+        "nome": "rhyperior",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\464.png",
+        "data": 1764609829949,
+        "level": 1,
+        "xp": 0,
+        "treinando": false,
+        "fimTreino": null,
+        "HP": null
+      }
+    ]
+  },
+  "558592413261": {
+    "nome": "Gabriel Moraes",
+    "saldo": 3358,
+    "registro": 1764278486373,
+    "lastDaily": 1764443901102,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 1764454501629,
+    "lastChatReward": 1764696982274,
+    "pokemons": [
+      {
+        "id": 6,
+        "nome": "melmetal",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\809.png",
+        "data": 1764284507451,
+        "level": 10,
+        "xp": 246,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100,
+        "golpes": [
+          {
+            "nome": "tail-whip",
+            "nivel": 9,
+            "power": 0,
+            "accuracy": 100,
+            "pp": 30,
+            "type": "normal"
+          },
+          {
+            "nome": "thunder-punch",
+            "nivel": 1,
+            "power": 75,
+            "accuracy": 100,
+            "pp": 15,
+            "type": "electric"
+          },
+          {
+            "nome": "headbutt",
+            "nivel": 1,
+            "power": 70,
+            "accuracy": 100,
+            "pp": 15,
+            "type": "normal"
+          },
+          {
+            "nome": "harden",
+            "nivel": 1,
+            "power": 0,
+            "accuracy": 100,
+            "pp": 30,
+            "type": "normal"
+          }
+        ]
+      },
+      {
+        "id": 7,
+        "nome": "keldeo-ordinary",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\647.png",
+        "data": 1764298929702,
+        "level": 4,
+        "xp": 72,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100,
+        "golpes": [
+          {
+            "nome": "leer",
+            "nivel": 1,
+            "power": 0,
+            "accuracy": 100,
+            "pp": 30,
+            "type": "normal"
+          },
+          {
+            "nome": "aqua-jet",
+            "nivel": 1,
+            "power": 40,
+            "accuracy": 100,
+            "pp": 20,
+            "type": "water"
+          },
+          {
+            "nome": "secret-sword",
+            "nivel": 1,
+            "power": 85,
+            "accuracy": 100,
+            "pp": 10,
+            "type": "fighting"
+          }
+        ]
+      },
+      {
+        "id": 8,
+        "nome": "yveltal",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\717.png",
+        "data": 1764337603371,
+        "level": 3,
+        "xp": 41,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100,
+        "golpes": [
+          {
+            "nome": "razor-wind",
+            "nivel": 1,
+            "power": 80,
+            "accuracy": 100,
+            "pp": 10,
+            "type": "normal"
+          },
+          {
+            "nome": "gust",
+            "nivel": 1,
+            "power": 40,
+            "accuracy": 100,
+            "pp": 35,
+            "type": "flying"
+          }
+        ]
+      },
+      {
+        "id": 10,
+        "nome": "eternatus",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\890.png",
+        "data": 1764356135311,
+        "level": 2,
+        "xp": 23,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100,
+        "golpes": [
+          {
+            "nome": "agility",
+            "nivel": 1,
+            "power": 0,
+            "accuracy": 100,
+            "pp": 30,
+            "type": "psychic"
+          },
+          {
+            "nome": "confuse-ray",
+            "nivel": 1,
+            "power": 0,
+            "accuracy": 100,
+            "pp": 10,
+            "type": "ghost"
+          },
+          {
+            "nome": "poison-tail",
+            "nivel": 1,
+            "power": 50,
+            "accuracy": 100,
+            "pp": 25,
+            "type": "poison"
+          },
+          {
+            "nome": "dragon-tail",
+            "nivel": 1,
+            "power": 60,
+            "accuracy": 90,
+            "pp": 10,
+            "type": "dragon"
+          }
+        ]
+      },
+      {
+        "id": 11,
+        "nome": "nuzleaf",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\274.png",
+        "data": 1764421486157,
+        "level": 12,
+        "xp": 649,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100,
+        "golpes": [
+          {
+            "nome": "pound",
+            "nivel": 1,
+            "power": 40,
+            "accuracy": 100,
+            "pp": 35,
+            "type": "normal"
+          },
+          {
+            "nome": "tackle",
+            "nivel": 1,
+            "power": 40,
+            "accuracy": 100,
+            "pp": 35,
+            "type": "normal"
+          },
+          {
+            "nome": "absorb",
+            "nivel": 1,
+            "power": 20,
+            "accuracy": 100,
+            "pp": 25,
+            "type": "grass"
+          },
+          {
+            "nome": "explosion",
+            "nivel": 1,
+            "power": 250,
+            "accuracy": 100,
+            "pp": 5,
+            "type": "normal"
+          }
+        ]
+      }
+    ],
+    "farm_ate": null
+  },
+  "558592732708": {
+    "nome": "Rafael",
+    "saldo": 4063,
+    "registro": 1764278490415,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 1764512930824,
+    "pokemons": [
+      {
+        "id": 6,
+        "nome": "eternatus",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\890.png",
+        "data": 1764282955228,
+        "level": 8,
+        "xp": 248,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100,
+        "golpes": [
+          {
+            "nome": "toxic",
+            "nivel": 8,
+            "power": 0,
+            "accuracy": 90,
+            "pp": 10,
+            "type": "poison"
+          },
+          {
+            "nome": "agility",
+            "nivel": 1,
+            "power": 0,
+            "accuracy": 100,
+            "pp": 30,
+            "type": "psychic"
+          },
+          {
+            "nome": "confuse-ray",
+            "nivel": 1,
+            "power": 0,
+            "accuracy": 100,
+            "pp": 10,
+            "type": "ghost"
+          },
+          {
+            "nome": "poison-tail",
+            "nivel": 1,
+            "power": 50,
+            "accuracy": 100,
+            "pp": 25,
+            "type": "poison"
+          }
+        ]
+      },
+      {
+        "id": 11,
+        "nome": "landorus-incarnate",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\645.png",
+        "data": 1764417100172,
+        "level": 3,
+        "xp": 131,
+        "treinando": false,
+        "fimTreino": null,
+        "golpes": [
+          {
+            "nome": "tackle",
+            "nivel": 1,
+            "power": 40,
+            "accuracy": 100,
+            "pp": 35,
+            "type": "normal"
+          },
+          {
+            "nome": "sand-tomb",
+            "nivel": 1,
+            "power": 35,
+            "accuracy": 85,
+            "pp": 15,
+            "type": "ground"
+          },
+          {
+            "nome": "mud-shot",
+            "nivel": 1,
+            "power": 55,
+            "accuracy": 95,
+            "pp": 15,
+            "type": "ground"
+          },
+          {
+            "nome": "smack-down",
+            "nivel": 1,
+            "power": 50,
+            "accuracy": 100,
+            "pp": 15,
+            "type": "rock"
+          }
+        ],
+        "hp": 100,
+        "dead": false
+      },
+      {
+        "id": 15,
+        "nome": "zygarde-50",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\718.png",
+        "data": 1764419394646,
+        "level": 3,
+        "xp": 131,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100,
+        "golpes": [
+          {
+            "nome": "bite",
+            "nivel": 1,
+            "power": 60,
+            "accuracy": 100,
+            "pp": 25,
+            "type": "dark"
+          },
+          {
+            "nome": "dragon-breath",
+            "nivel": 1,
+            "power": 60,
+            "accuracy": 100,
+            "pp": 20,
+            "type": "dragon"
+          },
+          {
+            "nome": "bulldoze",
+            "nivel": 1,
+            "power": 60,
+            "accuracy": 100,
+            "pp": 20,
+            "type": "ground"
+          },
+          {
+            "nome": "thousand-arrows",
+            "nivel": 1,
+            "power": 90,
+            "accuracy": 100,
+            "pp": 10,
+            "type": "ground"
+          }
+        ]
+      },
+      {
+        "id": 16,
+        "nome": "incineroar",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\727.png",
+        "data": 1764421649313,
+        "level": 2,
+        "xp": 16,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100,
+        "golpes": [
+          {
+            "nome": "scratch",
+            "nivel": 1,
+            "power": 40,
+            "accuracy": 100,
+            "pp": 35,
+            "type": "normal"
+          },
+          {
+            "nome": "ember",
+            "nivel": 1,
+            "power": 40,
+            "accuracy": 100,
+            "pp": 25,
+            "type": "fire"
+          },
+          {
+            "nome": "bulk-up",
+            "nivel": 1,
+            "power": 0,
+            "accuracy": 100,
+            "pp": 20,
+            "type": "fighting"
+          },
+          {
+            "nome": "darkest-lariat",
+            "nivel": 1,
+            "power": 85,
+            "accuracy": 100,
+            "pp": 10,
+            "type": "dark"
+          }
+        ]
+      },
+      {
+        "id": 17,
+        "nome": "braviary",
+        "imagem": "C:\\Users\\caioh\\Desktop\\Lainbot-main\\cache\\poke\\628.png",
+        "data": 1764422898658,
+        "level": 2,
+        "xp": 80,
+        "treinando": false,
+        "fimTreino": null,
+        "hp": 100,
+        "golpes": [
+          {
+            "nome": "leer",
+            "nivel": 1,
+            "power": 0,
+            "accuracy": 100,
+            "pp": 30,
+            "type": "normal"
+          },
+          {
+            "nome": "peck",
+            "nivel": 1,
+            "power": 35,
+            "accuracy": 100,
+            "pp": 35,
+            "type": "flying"
+          },
+          {
+            "nome": "sky-attack",
+            "nivel": 1,
+            "power": 140,
+            "accuracy": 90,
+            "pp": 5,
+            "type": "flying"
+          }
+        ]
+      }
+    ],
+    "farm_ate": null
+  },
+  "556183827404": {
+    "nome": "Marco",
+    "saldo": 1000,
+    "registro": 1764278697603,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 0,
+    "pokemons": []
+  },
+  "120363421723704319": {
+    "nome": "Usuário",
+    "saldo": 9396,
+    "registro": 1764280732633,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 1764725228581,
+    "pokemons": []
+  },
+  "558586831599": {
+    "nome": "Mateus",
+    "saldo": 1132,
+    "registro": 1764338943552,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 1764689451786,
+    "pokemons": []
+  },
+  "169990913298568": {
+    "nome": "Lain bot",
+    "saldo": 1010,
+    "registro": 1764701655628,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 1764701655630,
+    "pokemons": []
+  },
+  "156448545861857": {
+    "nome": "156448545861857",
+    "saldo": 1000,
+    "registro": 1764724312738,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 0,
+    "pokemons": []
+  },
+  "120363422294887098": {
+    "nome": "Usuário",
+    "saldo": 1054,
+    "registro": 1764724314524,
+    "lastDaily": 0,
+    "vitorias": 0,
+    "derrotas": 0,
+    "apostaTotal": 0,
+    "preso": false,
+    "prisao_ate": 0,
+    "nextFuga": 0,
+    "lastChatReward": 1764725269536,
+    "pokemons": []
+  }
+}
